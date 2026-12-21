@@ -1,0 +1,27 @@
+/* Additions for the screens-only docs page (loads after css/style.css) */
+.crumb-inner .theme-wrap{display:flex;align-items:center;gap:10px}
+.crumb-inner .theme-lbl{font-size:.84rem;font-weight:500;color:var(--heading)}
+.crumb-inner .theme-switch{background:var(--surface-2);border:1px solid var(--border)}
+[data-theme="dark"] .crumb-inner .theme-switch{background:var(--otis-orange);border-color:var(--otis-orange)}
+.crumb-inner #crumbBlock{color:var(--heading);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.screen-block{padding:26px 32px;margin-bottom:22px}
+.screen-block .block-head h3{font-size:1.7rem}
+.screen-block .stage{padding:24px 18px 18px}
+.screen-block .phone{max-width:250px}
+.screen-block .shot.is-tall .phone-screen{aspect-ratio:9/16}
+.screen-block.flash{box-shadow:0 0 0 3px rgba(255,101,1,.45),var(--shadow-md)}
+.view-btn{border:0;cursor:pointer}
+.doc-footer .ft-logo{background:var(--otis-navy);border-radius:14px;padding:8px 14px;height:52px}
+.sec-head .chips .chip{max-width:100%}
+@media (max-width:575.98px){.screen-block{padding:20px 16px}.screen-block .block-head h3{font-size:1.4rem}}
+/* one block per module: all screens together */
+.screens-block{padding:18px;margin-bottom:26px}
+.screens-block .stage{padding:34px 22px 26px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:40px 26px}
+.shots .phone{max-width:250px}
+.shots .shot figcaption b{font-size:.98rem}
+.shot.flash .phone{box-shadow:0 0 0 3px rgba(255,101,1,.6),0 18px 40px rgba(2,27,68,.22)}
+@media (max-width:575.98px){.screens-block{padding:10px}.screens-block .stage{padding:22px 10px 18px}.shots{grid-template-columns:repeat(2,1fr);gap:28px 12px}}
+
+/* dark theme: dark phone captures, so no white flash while they load */
+[data-theme="dark"] .phone-screen{background:#001236}

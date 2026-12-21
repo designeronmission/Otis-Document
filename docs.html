@@ -1,0 +1,1495 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Otis App Documentation · Screens</title>
+    <meta name="description" content="Every screen of the Otis mobile app, grouped by module: 55 screens in 8 modules.">
+    <meta name="theme-color" content="#07285e">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="vendor/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/docs-screens.css">
+    <script>try {if (localStorage.getItem("otis-docs-theme") === "dark") document.documentElement.setAttribute("data-theme", "dark")} catch (e) { }</script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="reading-progress" id="readingProgress"></div>
+        <header class="mobile-bar d-lg-none"><img src="assets/img/logo-white.png" alt="Otis" width="52"
+                height="34"><button class="btn-menu" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#docSidebar" aria-controls="docSidebar" aria-label="Open navigation"><i
+                    class="bi bi-list"></i></button></header>
+        <aside class="offcanvas-lg offcanvas-start doc-sidebar" tabindex="-1" id="docSidebar"
+            aria-label="Screen navigation">
+            <div class="offcanvas-body">
+                <div class="sb-brand"><a href="#introduction" aria-label="Otis documentation home"><img
+                            src="assets/img/logo-white.png" alt="Otis, has you covered." width="124"
+                            height="82"></a><span class="sb-tag d-none d-lg-inline">Docs</span><button type="button"
+                        class="btn-close btn-close-white ms-auto d-lg-none" data-bs-dismiss="offcanvas"
+                        data-bs-target="#docSidebar" aria-label="Close"></button></div>
+                <div class="sb-search"><i class="bi bi-search"></i><input id="navSearch" type="search"
+                        placeholder="Search screens…" autocomplete="off" aria-label="Search screens"><kbd
+                        class="d-none d-lg-block">/</kbd></div>
+                <nav class="doc-nav" id="docNav" aria-label="Screens">
+                    <div class="nav-label">Getting started</div>
+                    <div class="nav-group" data-group="introduction"><a class="nav-main" href="#introduction"><span
+                                class="ico"><i class="bi bi-house-heart-fill"></i></span><span
+                                class="nm">Introduction</span><i class="bi bi-chevron-down caret" role="button"
+                                aria-label="Toggle Introduction"></i></a>
+                        <div class="nav-sub-wrap">
+                            <ul class="nav-sub">
+                                <li><a href="#intro-about">About this documentation</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="nav-label">Screens</div>
+                    <div class="nav-group" data-group="login"><a class="nav-main" href="#login"><span class="ico"><i
+                                    class="bi bi-box-arrow-in-right"></i></span><span class="nm">Login &amp;
+                                OTP</span><span class="cnt">2</span><i class="bi bi-chevron-down caret" role="button"
+                                aria-label="Toggle Login &amp; OTP screens"></i></a>
+                        <div class="nav-sub-wrap">
+                            <ul class="nav-sub">
+                                <li><a href="#s-login-phone">Access Your Account</a></li>
+                                <li><a href="#s-login-otp">Verify OTP</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="nav-group" data-group="dashboard"><a class="nav-main" href="#dashboard"><span
+                                class="ico"><i class="bi bi-grid-1x2-fill"></i></span><span
+                                class="nm">Dashboard</span><span class="cnt">8</span><i class="bi bi-chevron-down caret"
+                                role="button" aria-label="Toggle Dashboard screens"></i></a>
+                        <div class="nav-sub-wrap">
+                            <ul class="nav-sub">
+                                <li><a href="#s-dash-cash-advance">Cash Advance card</a></li>
+                                <li><a href="#s-dash-credit-score">Credit score</a></li>
+                                <li><a href="#s-dash-accounts-reminders">Accounts &amp; reminders</a></li>
+                                <li><a href="#s-dash-transactions">Recent Transactions</a></li>
+                                <li><a href="#s-dash-offers-carousel">Savings &amp; pet care</a></li>
+                                <li><a href="#s-dash-recommended">Recommended</a></li>
+                                <li><a href="#s-dash-travel-insurance">Travel &amp; device cover</a></li>
+                                <li><a href="#s-dash-telehealth">Telehealth</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="nav-group" data-group="insights"><a class="nav-main" href="#insights"><span
+                                class="ico"><i class="bi bi-bar-chart-line-fill"></i></span><span
+                                class="nm">Insights</span><span class="cnt">7</span><i class="bi bi-chevron-down caret"
+                                role="button" aria-label="Toggle Insights screens"></i></a>
+                        <div class="nav-sub-wrap">
+                            <ul class="nav-sub">
+                                <li><a href="#s-insights-overview">Overview</a></li>
+                                <li><a href="#s-insights-cashflow">Cash Flow</a></li>
+                                <li><a href="#s-insights-income">Income</a></li>
+                                <li><a href="#s-insights-spending">Spending</a></li>
+                                <li><a href="#s-insights-patterns">Patterns</a></li>
+                                <li><a href="#s-insights-debt">Debt &amp; Loans</a></li>
+                                <li><a href="#s-insights-transactions">Transactions</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="nav-group" data-group="budget"><a class="nav-main" href="#budget"><span class="ico"><i
+                                    class="bi bi-pie-chart-fill"></i></span><span class="nm">Budget</span><span
+                                class="cnt">9</span><i class="bi bi-chevron-down caret" role="button"
+                                aria-label="Toggle Budget screens"></i></a>
+                        <div class="nav-sub-wrap">
+                            <ul class="nav-sub">
+                                <li><a href="#s-budget-home">Budget</a></li>
+                                <li><a href="#s-budget-edit-group">Edit Group</a></li>
+                                <li><a href="#s-budget-edit-group-color">Edit Group — colour</a></li>
+                                <li><a href="#s-budget-add-category">Add Category</a></li>
+                                <li><a href="#s-budget-add-transaction">Add Transaction</a></li>
+                                <li><a href="#s-budget-account-summary">Account Summary</a></li>
+                                <li><a href="#s-budget-add-account-1">Add Account — step 1</a></li>
+                                <li><a href="#s-budget-add-account-2">Add Account — step 2</a></li>
+                                <li><a href="#s-budget-set-budget">Set Budget</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="nav-group" data-group="goals"><a class="nav-main" href="#goals"><span class="ico"><i
+                                    class="bi bi-bullseye"></i></span><span class="nm">Goals</span><span
+                                class="cnt">6</span><i class="bi bi-chevron-down caret" role="button"
+                                aria-label="Toggle Goals screens"></i></a>
+                        <div class="nav-sub-wrap">
+                            <ul class="nav-sub">
+                                <li><a href="#s-goals-home">By Goal</a></li>
+                                <li><a href="#s-goals-by-account">By Account</a></li>
+                                <li><a href="#s-goal-details">Goal Details</a></li>
+                                <li><a href="#s-goal-create-1">Step 1 — Category</a></li>
+                                <li><a href="#s-goal-create-1-selected">Step 1 — selected</a></li>
+                                <li><a href="#s-goal-create-2">Step 2 — Details</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="nav-group" data-group="offers"><a class="nav-main" href="#offers"><span class="ico"><i
+                                    class="bi bi-gift-fill"></i></span><span class="nm">Offers</span><span
+                                class="cnt">8</span><i class="bi bi-chevron-down caret" role="button"
+                                aria-label="Toggle Offers screens"></i></a>
+                        <div class="nav-sub-wrap">
+                            <ul class="nav-sub">
+                                <li><a href="#s-offers-all">All Offers</a></li>
+                                <li><a href="#s-offers-health">Health</a></li>
+                                <li><a href="#s-offers-pet">Pet</a></li>
+                                <li><a href="#s-offers-auto">Auto</a></li>
+                                <li><a href="#s-offers-finance">Finance</a></li>
+                                <li><a href="#s-offers-shopping">Shopping</a></li>
+                                <li><a href="#s-offers-purchased-empty">Purchased — empty</a></li>
+                                <li><a href="#s-offers-handpicked-empty">Handpicked — empty</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="nav-group" data-group="advance"><a class="nav-main" href="#advance"><span class="ico"><i
+                                    class="bi bi-lightning-charge-fill"></i></span><span class="nm">Cash
+                                Advance</span><span class="cnt">7</span><i class="bi bi-chevron-down caret"
+                                role="button" aria-label="Toggle Cash Advance screens"></i></a>
+                        <div class="nav-sub-wrap">
+                            <ul class="nav-sub">
+                                <li><a href="#s-advance-eligible">Cash Advance card</a></li>
+                                <li><a href="#s-advance-get">Get Cash Advance</a></li>
+                                <li><a href="#s-advance-confirm">Confirm Your Advance</a></li>
+                                <li><a href="#s-advance-dashboard-card">Cash Advance card — repayment</a></li>
+                                <li><a href="#s-advance-active">Active Repayment</a></li>
+                                <li><a href="#s-advance-repay-sheet">Repay early</a></li>
+                                <li><a href="#s-advance-unlocked">Your advance limit</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="nav-group" data-group="cart"><a class="nav-main" href="#cart"><span class="ico"><i
+                                    class="bi bi-cart3"></i></span><span class="nm">Cart &amp; Orders</span><span
+                                class="cnt">2</span><i class="bi bi-chevron-down caret" role="button"
+                                aria-label="Toggle Cart &amp; Orders screens"></i></a>
+                        <div class="nav-sub-wrap">
+                            <ul class="nav-sub">
+                                <li><a href="#s-cart">Cart</a></li>
+                                <li><a href="#s-order-confirmed">Order Confirmed</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="nav-group" data-group="menu"><a class="nav-main" href="#menu"><span class="ico"><i
+                                    class="bi bi-person-circle"></i></span><span class="nm">Menu &amp;
+                                Profile</span><span class="cnt">11</span><i class="bi bi-chevron-down caret"
+                                role="button" aria-label="Toggle Menu &amp; Profile screens"></i></a>
+                        <div class="nav-sub-wrap">
+                            <ul class="nav-sub">
+                                <li><a href="#s-menu-drawer">Side menu</a></li>
+                                <li><a href="#s-menu-profile">My Profile</a></li>
+                                <li><a href="#s-menu-bank-accounts">Bank Accounts</a></li>
+                                <li><a href="#s-menu-connect-accounts">Connect Accounts</a></li>
+                                <li><a href="#s-menu-account-linked">Linked tab</a></li>
+                                <li><a href="#s-menu-account-manual">Manual tab</a></li>
+                                <li><a href="#s-menu-statement">Account Statement</a></li>
+                                <li><a href="#s-menu-add-funds">Add funds</a></li>
+                                <li><a href="#s-menu-orders">My Orders</a></li>
+                                <li><a href="#s-menu-reminders">Reminders</a></li>
+                                <li><a href="#s-menu-reminder-view">View Reminder</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="nav-empty" id="navEmpty">No screens match your search.</div>
+                </nav>
+            </div>
+        </aside>
+        <div class="doc-main">
+            <div class="crumb-bar">
+                <div class="crumb-inner">
+                    <a class="home" href="#introduction"><i class="bi bi-journal-text"></i> Docs</a><i
+                        class="bi bi-chevron-right sep"></i><span class="cur" id="crumbSection">Introduction</span><i
+                        class="bi bi-chevron-right sep" id="crumbSep" style="display:none"></i><span
+                        id="crumbBlock"></span>
+                    <span class="spacer"></span>
+                    <div class="theme-wrap"><span class="theme-lbl d-none d-sm-inline" id="themeLabel">Dark
+                            Theme</span><button class="theme-switch" id="themeToggle" type="button" role="switch"
+                            aria-pressed="false" aria-label="Toggle dark theme"></button></div>
+                </div>
+            </div>
+            <main class="content">
+                <section class="doc-section" id="introduction" data-spy data-section="introduction"
+                    data-title="Introduction" data-section-title="Introduction">
+                    <div class="hero reveal in">
+                        <div class="row align-items-center g-4">
+                            <div class="col-lg-7">
+                                <img class="hero-logo" src="assets/img/logo-white.png" alt="Otis, has you covered."
+                                    width="150" height="99">
+                                <div class="eyebrow"><i class="bi bi-journal-richtext"></i> App documentation</div>
+                                <h1>Every Otis screen, <span>explained.</span></h1>
+                                <p class="lead">A complete walkthrough of the Otis mobile app — sign-in, dashboard,
+                                    insights, budgeting, goals, offers, cash advance, cart and menu — built from the
+                                    real screens.</p>
+                                <div class="hero-stats">
+                                    <div class="hero-stat"><b>60</b><span>Screens</span></div>
+                                    <div class="hero-stat"><b>9</b><span>Modules</span></div>
+                                    <div class="hero-stat"><b>7</b><span>Insight views</span></div>
+                                    <div class="hero-stat"><b>9</b><span>Offers</span></div>
+                                </div>
+                            </div>
+                            <div class="col-lg-5">
+                                <div class="hero-phones" aria-hidden="true">
+                                    <div class="phone p1">
+                                        <div class="phone-screen"><img src="assets/img/budget-home.webp" width="640"
+                                                height="1897" alt="" data-dark="assets/img/budget-home-dark.webp"></div>
+                                    </div>
+                                    <div class="phone p2">
+                                        <div class="phone-screen"><img src="assets/img/dash-cash-advance.webp"
+                                                width="640" height="1349" alt=""
+                                                data-dark="assets/img/dash-cash-advance-dark.webp"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4"></div>
+                    <article class="doc-block reveal" id="intro-about" data-spy data-block data-section="introduction"
+                        data-title="About this documentation" data-section-title="Introduction">
+                        <div class="block-head"><span class="tag">Overview</span>
+                            <h3>About this documentation<a class="anchor" href="#intro-about"
+                                    aria-label="Copy link to this section"><i class="bi bi-link-45deg"></i></a></h3>
+                        </div>
+                        <p class="mb-3">This documentation walks through the Otis mobile app screen by screen. The left
+                            sidebar is fixed and lists every module and screen by name; the right-hand column scrolls
+                            through the screens themselves, shown in phone frames.</p>
+                        <div class="sub-h">Modules</div>
+                        <div class="row g-3">
+                            <div class="col-sm-6 col-xl-3"><a class="mod-card" href="#login"><span class="num">2
+                                        screens</span><span class="mi"><i class="bi bi-box-arrow-in-right"></i></span>
+                                    <h4>Login &amp; OTP</h4>
+                                    <p>Passwordless sign-in: enter a cell phone number, then verify it with a six-digit
+                                        one-time code.</p><span class="go">Open module <i
+                                            class="bi bi-arrow-right"></i></span>
+                                </a></div>
+                            <div class="col-sm-6 col-xl-3"><a class="mod-card" href="#dashboard"><span class="num">8
+                                        screens</span><span class="mi"><i class="bi bi-grid-1x2-fill"></i></span>
+                                    <h4>Dashboard</h4>
+                                    <p>The home tab: cash-advance limit, credit score, bank cards, reminders and recent
+                                        activity, then curated offers and recommendations.</p><span class="go">Open
+                                        module <i class="bi bi-arrow-right"></i></span>
+                                </a></div>
+                            <div class="col-sm-6 col-xl-3"><a class="mod-card" href="#insights"><span class="num">7
+                                        screens</span><span class="mi"><i class="bi bi-bar-chart-line-fill"></i></span>
+                                    <h4>Insights</h4>
+                                    <p>A financial-health report with seven analysis views: health score, cash flow,
+                                        income, spending, patterns, debt and transactions.</p><span class="go">Open
+                                        module <i class="bi bi-arrow-right"></i></span>
+                                </a></div>
+                            <div class="col-sm-6 col-xl-3"><a class="mod-card" href="#budget"><span class="num">9
+                                        screens</span><span class="mi"><i class="bi bi-pie-chart-fill"></i></span>
+                                    <h4>Budget</h4>
+                                    <p>Plan monthly spending by group, record purchases, and manage the accounts that
+                                        feed the numbers.</p><span class="go">Open module <i
+                                            class="bi bi-arrow-right"></i></span>
+                                </a></div>
+                            <div class="col-sm-6 col-xl-3"><a class="mod-card" href="#goals"><span class="num">6
+                                        screens</span><span class="mi"><i class="bi bi-bullseye"></i></span>
+                                    <h4>Goals</h4>
+                                    <p>Savings goals with a guided creation wizard, progress ring and savings forecast.
+                                    </p><span class="go">Open module <i class="bi bi-arrow-right"></i></span>
+                                </a></div>
+                            <div class="col-sm-6 col-xl-3"><a class="mod-card" href="#offers"><span class="num">8
+                                        screens</span><span class="mi"><i class="bi bi-gift-fill"></i></span>
+                                    <h4>Offers</h4>
+                                    <p>Member benefits across Health, Pet, Auto, Finance and Shopping, with filters and
+                                        empty states.</p><span class="go">Open module <i
+                                            class="bi bi-arrow-right"></i></span>
+                                </a></div>
+                            <div class="col-sm-6 col-xl-3"><a class="mod-card" href="#advance"><span class="num">7
+                                        screens</span><span class="mi"><i
+                                            class="bi bi-lightning-charge-fill"></i></span>
+                                    <h4>Cash Advance</h4>
+                                    <p>The $50 → $200 unlock ladder, funding and confirmation, active repayment and the
+                                        repay-early sheet.</p><span class="go">Open module <i
+                                            class="bi bi-arrow-right"></i></span>
+                                </a></div>
+                            <div class="col-sm-6 col-xl-3"><a class="mod-card" href="#cart"><span class="num">2
+                                        screens</span><span class="mi"><i class="bi bi-cart3"></i></span>
+                                    <h4>Cart &amp; Orders</h4>
+                                    <p>Subscription cart, checkout bar and the order-confirmed receipt.</p><span
+                                        class="go">Open module <i class="bi bi-arrow-right"></i></span>
+                                </a></div>
+                            <div class="col-sm-6 col-xl-3"><a class="mod-card" href="#menu"><span class="num">11
+                                        screens</span><span class="mi"><i class="bi bi-person-circle"></i></span>
+                                    <h4>Menu &amp; Profile</h4>
+                                    <p>Drawer, profile, banking, orders and reminders.</p><span class="go">Open module
+                                        <i class="bi bi-arrow-right"></i></span>
+                                </a></div>
+                        </div>
+                        <div class="sub-h">How to read this guide</div>
+                        <div class="row g-3">
+                            <div class="col-md-4">
+                                <div class="principle"><span class="pi"><i class="bi bi-phone"></i></span>
+                                    <div><b>Screens</b><span>Click any phone to open it full-size. Use ← → to move
+                                            between screens. Tall captures show a preview with an expand badge.</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="principle"><span class="pi"><i class="bi bi-layout-sidebar"></i></span>
+                                    <div><b>Screen names</b><span>Every screen is listed by name in the left sidebar.
+                                            Click a name to jump to it; the current one highlights as you scroll.</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="principle"><span class="pi"><i class="bi bi-table"></i></span>
+                                    <div><b>Sample data</b><span>Names, balances and dates in the screenshots are
+                                            demonstration data and are not real.</span></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="callout info"><i class="bi bi-keyboard"></i>
+                            <div>Press <kbd class="k">/</kbd> to search the sidebar, and use the switch at the top right
+                                for dark mode.</div>
+                        </div>
+                    </article>
+                    <div class="pager"><span></span><a class="next" href="#login"><small>Next →</small><b>Login &amp;
+                                OTP</b></a></div>
+                </section>
+                <section class="doc-section" id="login" data-spy data-section="login" data-title="Login &amp; OTP"
+                    data-section-title="Login &amp; OTP">
+                    <header class="sec-head reveal"><span class="sec-ico"><i
+                                class="bi bi-box-arrow-in-right"></i></span>
+                        <div>
+                            <div class="sec-kicker">Module 01 · Access</div>
+                            <h2>Login &amp; OTP</h2>
+                            <p>Passwordless sign-in: enter a cell phone number, then verify it with a six-digit one-time
+                                code.</p>
+                            <div class="chips"><span class="chip">2 screens</span><span class="chip">Phone
+                                    number</span><span class="chip">Verify OTP</span></div>
+                        </div>
+                    </header>
+                    <article class="doc-block screens-block reveal in">
+                        <div class="stage">
+                            <div class="shots">
+                                <figure class="shot" id="s-login-phone" data-spy data-block data-section="login"
+                                    data-title="Access Your Account" data-section-title="Login &amp; OTP"
+                                    data-full="assets/img/login-phone.webp"
+                                    data-full-dark="assets/img/login-phone-dark.webp"
+                                    data-desc="Cell phone number and Send OTP. Login &amp; OTP module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/login-phone.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Access Your Account screen of the Otis app"
+                                                data-dark="assets/img/login-phone-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Access Your Account</b><span>Cell phone number and Send OTP</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-login-otp" data-spy data-block data-section="login"
+                                    data-title="Verify OTP" data-section-title="Login &amp; OTP"
+                                    data-full="assets/img/login-otp.webp"
+                                    data-full-dark="assets/img/login-otp-dark.webp"
+                                    data-desc="Six-digit code, resend timer and Auto-fill. Login &amp; OTP module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/login-otp.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Verify OTP screen of the Otis app"
+                                                data-dark="assets/img/login-otp-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Verify OTP</b><span>Six-digit code, resend timer and Auto-fill</span>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="pager"><a class="prev" href="#introduction"><small>←
+                                Previous</small><b>Introduction</b></a><a class="next" href="#dashboard"><small>Next
+                                →</small><b>Dashboard</b></a></div>
+                </section>
+                <section class="doc-section" id="dashboard" data-spy data-section="dashboard" data-title="Dashboard"
+                    data-section-title="Dashboard">
+                    <header class="sec-head reveal"><span class="sec-ico"><i class="bi bi-grid-1x2-fill"></i></span>
+                        <div>
+                            <div class="sec-kicker">Module 02 · Tab 1</div>
+                            <h2>Dashboard</h2>
+                            <p>The home tab: cash-advance limit, credit score, bank cards, reminders and recent
+                                activity, then curated offers and recommendations.</p>
+                            <div class="chips"><span class="chip">8 screens</span><span class="chip">Cash Advance
+                                    card</span><span class="chip">Credit score</span><span class="chip">Accounts &amp;
+                                    reminders</span></div>
+                        </div>
+                    </header>
+                    <article class="doc-block screens-block reveal in">
+                        <div class="stage">
+                            <div class="shots">
+                                <figure class="shot" id="s-dash-cash-advance" data-spy data-block
+                                    data-section="dashboard" data-title="Cash Advance card"
+                                    data-section-title="Dashboard" data-full="assets/img/dash-cash-advance.webp"
+                                    data-full-dark="assets/img/dash-cash-advance-dark.webp"
+                                    data-desc="Eligible state with $75 available. Dashboard module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/dash-cash-advance.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Cash Advance card screen of the Otis app"
+                                                data-dark="assets/img/dash-cash-advance-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Cash Advance card</b><span>Eligible state with $75 available</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-dash-credit-score" data-spy data-block
+                                    data-section="dashboard" data-title="Credit score" data-section-title="Dashboard"
+                                    data-full="assets/img/dash-credit-score.webp"
+                                    data-full-dark="assets/img/dash-credit-score-dark.webp"
+                                    data-desc="Gauge + Credit Report Summary. Dashboard module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/dash-credit-score.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Credit score screen of the Otis app"
+                                                data-dark="assets/img/dash-credit-score-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Credit score</b><span>Gauge + Credit Report Summary</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-dash-accounts-reminders" data-spy data-block
+                                    data-section="dashboard" data-title="Accounts &amp; reminders"
+                                    data-section-title="Dashboard" data-full="assets/img/dash-accounts-reminders.webp"
+                                    data-full-dark="assets/img/dash-accounts-reminders-dark.webp"
+                                    data-desc="Visa card carousel, two reminders. Dashboard module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/dash-accounts-reminders.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Accounts &amp; reminders screen of the Otis app"
+                                                data-dark="assets/img/dash-accounts-reminders-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Accounts &amp; reminders</b><span>Visa card carousel, two
+                                            reminders</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-dash-transactions" data-spy data-block
+                                    data-section="dashboard" data-title="Recent Transactions"
+                                    data-section-title="Dashboard" data-full="assets/img/dash-transactions.webp"
+                                    data-full-dark="assets/img/dash-transactions-dark.webp"
+                                    data-desc="Seven latest rows. Dashboard module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/dash-transactions.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Recent Transactions screen of the Otis app"
+                                                data-dark="assets/img/dash-transactions-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Recent Transactions</b><span>Seven latest rows</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-dash-offers-carousel" data-spy data-block
+                                    data-section="dashboard" data-title="Savings &amp; pet care"
+                                    data-section-title="Dashboard" data-full="assets/img/dash-offers-carousel.webp"
+                                    data-full-dark="assets/img/dash-offers-carousel-dark.webp"
+                                    data-desc="Two promo carousels. Dashboard module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/dash-offers-carousel.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Savings &amp; pet care screen of the Otis app"
+                                                data-dark="assets/img/dash-offers-carousel-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Savings &amp; pet care</b><span>Two promo carousels</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-dash-recommended" data-spy data-block
+                                    data-section="dashboard" data-title="Recommended" data-section-title="Dashboard"
+                                    data-full="assets/img/dash-recommended.webp"
+                                    data-full-dark="assets/img/dash-recommended-dark.webp"
+                                    data-desc="Loan chances and picks. Dashboard module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/dash-recommended.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Recommended screen of the Otis app"
+                                                data-dark="assets/img/dash-recommended-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Recommended</b><span>Loan chances and picks</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-dash-travel-insurance" data-spy data-block
+                                    data-section="dashboard" data-title="Travel &amp; device cover"
+                                    data-section-title="Dashboard" data-full="assets/img/dash-travel-insurance.webp"
+                                    data-full-dark="assets/img/dash-travel-insurance-dark.webp"
+                                    data-desc="Insurance promos. Dashboard module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/dash-travel-insurance.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Travel &amp; device cover screen of the Otis app"
+                                                data-dark="assets/img/dash-travel-insurance-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Travel &amp; device cover</b><span>Insurance promos</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-dash-telehealth" data-spy data-block data-section="dashboard"
+                                    data-title="Telehealth" data-section-title="Dashboard"
+                                    data-full="assets/img/dash-telehealth.webp"
+                                    data-full-dark="assets/img/dash-telehealth-dark.webp"
+                                    data-desc="Hero and plan picker. Dashboard module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/dash-telehealth.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Telehealth screen of the Otis app"
+                                                data-dark="assets/img/dash-telehealth-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Telehealth</b><span>Hero and plan picker</span></figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="pager"><a class="prev" href="#login"><small>← Previous</small><b>Login &amp;
+                                OTP</b></a><a class="next" href="#insights"><small>Next →</small><b>Insights</b></a>
+                    </div>
+                </section>
+                <section class="doc-section" id="insights" data-spy data-section="insights" data-title="Insights"
+                    data-section-title="Insights">
+                    <header class="sec-head reveal"><span class="sec-ico"><i
+                                class="bi bi-bar-chart-line-fill"></i></span>
+                        <div>
+                            <div class="sec-kicker">Module 03 · Tab 2</div>
+                            <h2>Insights</h2>
+                            <p>A financial-health report with seven analysis views: health score, cash flow, income,
+                                spending, patterns, debt and transactions.</p>
+                            <div class="chips"><span class="chip">7 screens</span><span
+                                    class="chip">Overview</span><span class="chip">Cash Flow</span><span
+                                    class="chip">Income</span></div>
+                        </div>
+                    </header>
+                    <article class="doc-block screens-block reveal in">
+                        <div class="stage">
+                            <div class="shots">
+                                <figure class="shot is-tall" id="s-insights-overview" data-spy data-block
+                                    data-section="insights" data-title="Overview" data-section-title="Insights"
+                                    data-full="assets/img/insights-overview.webp"
+                                    data-full-dark="assets/img/insights-overview-dark.webp"
+                                    data-desc="Score, alerts and tips. Insights module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/insights-overview.webp"
+                                                width="640" height="2472" loading="lazy" decoding="async"
+                                                alt="Overview screen of the Otis app"
+                                                data-dark="assets/img/insights-overview-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Overview</b><span>Score, alerts and tips</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-insights-cashflow" data-spy data-block
+                                    data-section="insights" data-title="Cash Flow" data-section-title="Insights"
+                                    data-full="assets/img/insights-cashflow.webp"
+                                    data-full-dark="assets/img/insights-cashflow-dark.webp"
+                                    data-desc="Monthly table and Accounts. Insights module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/insights-cashflow.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Cash Flow screen of the Otis app"
+                                                data-dark="assets/img/insights-cashflow-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Cash Flow</b><span>Monthly table and Accounts</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-insights-income" data-spy data-block data-section="insights"
+                                    data-title="Income" data-section-title="Insights"
+                                    data-full="assets/img/insights-income.webp"
+                                    data-full-dark="assets/img/insights-income-dark.webp"
+                                    data-desc="Monthly Income vs Spending. Insights module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/insights-income.webp" width="640"
+                                                height="1435" loading="lazy" decoding="async"
+                                                alt="Income screen of the Otis app"
+                                                data-dark="assets/img/insights-income-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Income</b><span>Monthly Income vs Spending</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-insights-spending" data-spy data-block
+                                    data-section="insights" data-title="Spending" data-section-title="Insights"
+                                    data-full="assets/img/insights-spending.webp"
+                                    data-full-dark="assets/img/insights-spending-dark.webp"
+                                    data-desc="ATM, merchants and trend. Insights module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/insights-spending.webp"
+                                                width="640" height="1609" loading="lazy" decoding="async"
+                                                alt="Spending screen of the Otis app"
+                                                data-dark="assets/img/insights-spending-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Spending</b><span>ATM, merchants and trend</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-insights-patterns" data-spy data-block
+                                    data-section="insights" data-title="Patterns" data-section-title="Insights"
+                                    data-full="assets/img/insights-patterns.webp"
+                                    data-full-dark="assets/img/insights-patterns-dark.webp"
+                                    data-desc="Day-of-week, weekend split, fees. Insights module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/insights-patterns.webp"
+                                                width="640" height="1751" loading="lazy" decoding="async"
+                                                alt="Patterns screen of the Otis app"
+                                                data-dark="assets/img/insights-patterns-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Patterns</b><span>Day-of-week, weekend split, fees</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-insights-debt" data-spy data-block
+                                    data-section="insights" data-title="Debt &amp; Loans" data-section-title="Insights"
+                                    data-full="assets/img/insights-debt.webp"
+                                    data-full-dark="assets/img/insights-debt-dark.webp"
+                                    data-desc="Advance apps, payday loans, P2P. Insights module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/insights-debt.webp" width="640"
+                                                height="2199" loading="lazy" decoding="async"
+                                                alt="Debt &amp; Loans screen of the Otis app"
+                                                data-dark="assets/img/insights-debt-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Debt &amp; Loans</b><span>Advance apps, payday loans, P2P</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-insights-transactions" data-spy data-block
+                                    data-section="insights" data-title="Transactions" data-section-title="Insights"
+                                    data-full="assets/img/insights-transactions.webp"
+                                    data-full-dark="assets/img/insights-transactions-dark.webp"
+                                    data-desc="All Transactions (10). Insights module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/insights-transactions.webp"
+                                                width="640" height="1937" loading="lazy" decoding="async"
+                                                alt="Transactions screen of the Otis app"
+                                                data-dark="assets/img/insights-transactions-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Transactions</b><span>All Transactions (10)</span></figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="pager"><a class="prev" href="#dashboard"><small>← Previous</small><b>Dashboard</b></a><a
+                            class="next" href="#budget"><small>Next →</small><b>Budget</b></a></div>
+                </section>
+                <section class="doc-section" id="budget" data-spy data-section="budget" data-title="Budget"
+                    data-section-title="Budget">
+                    <header class="sec-head reveal"><span class="sec-ico"><i class="bi bi-pie-chart-fill"></i></span>
+                        <div>
+                            <div class="sec-kicker">Module 04 · Tab 3</div>
+                            <h2>Budget</h2>
+                            <p>Plan monthly spending by group, record purchases, and manage the accounts that feed the
+                                numbers.</p>
+                            <div class="chips"><span class="chip">9 screens</span><span class="chip">Budget</span><span
+                                    class="chip">Edit Group</span><span class="chip">Edit Group — colour</span></div>
+                        </div>
+                    </header>
+                    <article class="doc-block screens-block reveal in">
+                        <div class="stage">
+                            <div class="shots">
+                                <figure class="shot is-tall" id="s-budget-home" data-spy data-block
+                                    data-section="budget" data-title="Budget" data-section-title="Budget"
+                                    data-full="assets/img/budget-home.webp"
+                                    data-full-dark="assets/img/budget-home-dark.webp"
+                                    data-desc="Dec 2026 summary and Bills group. Budget module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/budget-home.webp" width="640"
+                                                height="1897" loading="lazy" decoding="async"
+                                                alt="Budget screen of the Otis app"
+                                                data-dark="assets/img/budget-home-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Budget</b><span>Dec 2026 summary and Bills group</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-budget-edit-group" data-spy data-block data-section="budget"
+                                    data-title="Edit Group" data-section-title="Budget"
+                                    data-full="assets/img/budget-edit-group.webp"
+                                    data-full-dark="assets/img/budget-edit-group-dark.webp"
+                                    data-desc="Choose Icon tab. Budget module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/budget-edit-group.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Edit Group screen of the Otis app"
+                                                data-dark="assets/img/budget-edit-group-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Edit Group</b><span>Choose Icon tab</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-budget-edit-group-color" data-spy data-block
+                                    data-section="budget" data-title="Edit Group — colour" data-section-title="Budget"
+                                    data-full="assets/img/budget-edit-group-color.webp"
+                                    data-full-dark="assets/img/budget-edit-group-color-dark.webp"
+                                    data-desc="Preview updates live. Budget module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/budget-edit-group-color.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Edit Group — colour screen of the Otis app"
+                                                data-dark="assets/img/budget-edit-group-color-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Edit Group — colour</b><span>Preview updates live</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-budget-add-category" data-spy data-block
+                                    data-section="budget" data-title="Add Category" data-section-title="Budget"
+                                    data-full="assets/img/budget-add-category.webp"
+                                    data-full-dark="assets/img/budget-add-category-dark.webp"
+                                    data-desc="Name a category in a group. Budget module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/budget-add-category.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Add Category screen of the Otis app"
+                                                data-dark="assets/img/budget-add-category-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Add Category</b><span>Name a category in a group</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-budget-add-transaction" data-spy data-block
+                                    data-section="budget" data-title="Add Transaction" data-section-title="Budget"
+                                    data-full="assets/img/budget-add-transaction.webp"
+                                    data-full-dark="assets/img/budget-add-transaction-dark.webp"
+                                    data-desc="Record a purchase in your budget. Budget module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/budget-add-transaction.webp"
+                                                width="640" height="1743" loading="lazy" decoding="async"
+                                                alt="Add Transaction screen of the Otis app"
+                                                data-dark="assets/img/budget-add-transaction-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Add Transaction</b><span>Record a purchase in your budget</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-budget-account-summary" data-spy data-block
+                                    data-section="budget" data-title="Account Summary" data-section-title="Budget"
+                                    data-full="assets/img/budget-account-summary.webp"
+                                    data-full-dark="assets/img/budget-account-summary-dark.webp"
+                                    data-desc="Manual Accounts tab. Budget module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/budget-account-summary.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Account Summary screen of the Otis app"
+                                                data-dark="assets/img/budget-account-summary-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Account Summary</b><span>Manual Accounts tab</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-budget-add-account-1" data-spy data-block
+                                    data-section="budget" data-title="Add Account — step 1" data-section-title="Budget"
+                                    data-full="assets/img/budget-add-account-1.webp"
+                                    data-full-dark="assets/img/budget-add-account-1-dark.webp"
+                                    data-desc="Name, type and date. Budget module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/budget-add-account-1.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Add Account — step 1 screen of the Otis app"
+                                                data-dark="assets/img/budget-add-account-1-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Add Account — step 1</b><span>Name, type and date</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-budget-add-account-2" data-spy data-block
+                                    data-section="budget" data-title="Add Account — step 2" data-section-title="Budget"
+                                    data-full="assets/img/budget-add-account-2.webp"
+                                    data-full-dark="assets/img/budget-add-account-2-dark.webp"
+                                    data-desc="Opening balance. Budget module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/budget-add-account-2.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Add Account — step 2 screen of the Otis app"
+                                                data-dark="assets/img/budget-add-account-2-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Add Account — step 2</b><span>Opening balance</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-budget-set-budget" data-spy data-block data-section="budget"
+                                    data-title="Set Budget" data-section-title="Budget"
+                                    data-full="assets/img/budget-set-budget.webp"
+                                    data-full-dark="assets/img/budget-set-budget-dark.webp"
+                                    data-desc="Category amounts by group. Budget module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/budget-set-budget.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Set Budget screen of the Otis app"
+                                                data-dark="assets/img/budget-set-budget-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Set Budget</b><span>Category amounts by group</span></figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="pager"><a class="prev" href="#insights"><small>← Previous</small><b>Insights</b></a><a
+                            class="next" href="#goals"><small>Next →</small><b>Goals</b></a></div>
+                </section>
+                <section class="doc-section" id="goals" data-spy data-section="goals" data-title="Goals"
+                    data-section-title="Goals">
+                    <header class="sec-head reveal"><span class="sec-ico"><i class="bi bi-bullseye"></i></span>
+                        <div>
+                            <div class="sec-kicker">Module 05 · Tab 4</div>
+                            <h2>Goals</h2>
+                            <p>Savings goals with a guided creation wizard, progress ring and savings forecast.</p>
+                            <div class="chips"><span class="chip">6 screens</span><span class="chip">By Goal</span><span
+                                    class="chip">By Account</span><span class="chip">Goal Details</span></div>
+                        </div>
+                    </header>
+                    <article class="doc-block screens-block reveal in">
+                        <div class="stage">
+                            <div class="shots">
+                                <figure class="shot is-tall" id="s-goals-home" data-spy data-block data-section="goals"
+                                    data-title="By Goal" data-section-title="Goals"
+                                    data-full="assets/img/goals-home.webp"
+                                    data-full-dark="assets/img/goals-home-dark.webp"
+                                    data-desc="Default view. Goals module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/goals-home.webp" width="640"
+                                                height="1774" loading="lazy" decoding="async"
+                                                alt="By Goal screen of the Otis app"
+                                                data-dark="assets/img/goals-home-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>By Goal</b><span>Default view</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-goals-by-account" data-spy data-block data-section="goals"
+                                    data-title="By Account" data-section-title="Goals"
+                                    data-full="assets/img/goals-by-account.webp"
+                                    data-full-dark="assets/img/goals-by-account-dark.webp"
+                                    data-desc="Goals grouped by funding account. Goals module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/goals-by-account.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="By Account screen of the Otis app"
+                                                data-dark="assets/img/goals-by-account-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>By Account</b><span>Goals grouped by funding account</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-goal-details" data-spy data-block
+                                    data-section="goals" data-title="Goal Details" data-section-title="Goals"
+                                    data-full="assets/img/goal-details.webp"
+                                    data-full-dark="assets/img/goal-details-dark.webp"
+                                    data-desc="Emergency goal. Goals module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/goal-details.webp" width="640"
+                                                height="2450" loading="lazy" decoding="async"
+                                                alt="Goal Details screen of the Otis app"
+                                                data-dark="assets/img/goal-details-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Goal Details</b><span>Emergency goal</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-goal-create-1" data-spy data-block
+                                    data-section="goals" data-title="Step 1 — Category" data-section-title="Goals"
+                                    data-full="assets/img/goal-create-1.webp"
+                                    data-full-dark="assets/img/goal-create-1-dark.webp"
+                                    data-desc="Nothing selected. Goals module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/goal-create-1.webp" width="640"
+                                                height="1507" loading="lazy" decoding="async"
+                                                alt="Step 1 — Category screen of the Otis app"
+                                                data-dark="assets/img/goal-create-1-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Step 1 — Category</b><span>Nothing selected</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-goal-create-1-selected" data-spy data-block
+                                    data-section="goals" data-title="Step 1 — selected" data-section-title="Goals"
+                                    data-full="assets/img/goal-create-1-selected.webp"
+                                    data-full-dark="assets/img/goal-create-1-selected-dark.webp"
+                                    data-desc="Vacation chosen. Goals module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/goal-create-1-selected.webp"
+                                                width="640" height="1741" loading="lazy" decoding="async"
+                                                alt="Step 1 — selected screen of the Otis app"
+                                                data-dark="assets/img/goal-create-1-selected-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Step 1 — selected</b><span>Vacation chosen</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-goal-create-2" data-spy data-block
+                                    data-section="goals" data-title="Step 2 — Details" data-section-title="Goals"
+                                    data-full="assets/img/goal-create-2.webp"
+                                    data-full-dark="assets/img/goal-create-2-dark.webp"
+                                    data-desc="Details form. Goals module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/goal-create-2.webp" width="640"
+                                                height="2621" loading="lazy" decoding="async"
+                                                alt="Step 2 — Details screen of the Otis app"
+                                                data-dark="assets/img/goal-create-2-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Step 2 — Details</b><span>Details form</span></figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="pager"><a class="prev" href="#budget"><small>← Previous</small><b>Budget</b></a><a
+                            class="next" href="#offers"><small>Next →</small><b>Offers</b></a></div>
+                </section>
+                <section class="doc-section" id="offers" data-spy data-section="offers" data-title="Offers"
+                    data-section-title="Offers">
+                    <header class="sec-head reveal"><span class="sec-ico"><i class="bi bi-gift-fill"></i></span>
+                        <div>
+                            <div class="sec-kicker">Module 06 · Tab 5</div>
+                            <h2>Offers</h2>
+                            <p>Member benefits across Health, Pet, Auto, Finance and Shopping, with filters and empty
+                                states.</p>
+                            <div class="chips"><span class="chip">8 screens</span><span class="chip">All
+                                    Offers</span><span class="chip">Health</span><span class="chip">Pet</span></div>
+                        </div>
+                    </header>
+                    <article class="doc-block screens-block reveal in">
+                        <div class="stage">
+                            <div class="shots">
+                                <figure class="shot is-tall" id="s-offers-all" data-spy data-block data-section="offers"
+                                    data-title="All Offers" data-section-title="Offers"
+                                    data-full="assets/img/offers-all.webp"
+                                    data-full-dark="assets/img/offers-all-dark.webp"
+                                    data-desc="9 offers, unfiltered. Offers module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/offers-all.webp" width="640"
+                                                height="4932" loading="lazy" decoding="async"
+                                                alt="All Offers screen of the Otis app"
+                                                data-dark="assets/img/offers-all-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>All Offers</b><span>9 offers, unfiltered</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-offers-health" data-spy data-block
+                                    data-section="offers" data-title="Health" data-section-title="Offers"
+                                    data-full="assets/img/offers-health.webp"
+                                    data-full-dark="assets/img/offers-health-dark.webp"
+                                    data-desc="3 offers. Offers module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/offers-health.webp" width="640"
+                                                height="2201" loading="lazy" decoding="async"
+                                                alt="Health screen of the Otis app"
+                                                data-dark="assets/img/offers-health-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Health</b><span>3 offers</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-offers-pet" data-spy data-block data-section="offers"
+                                    data-title="Pet" data-section-title="Offers" data-full="assets/img/offers-pet.webp"
+                                    data-full-dark="assets/img/offers-pet-dark.webp"
+                                    data-desc="1 offer. Offers module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/offers-pet.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Pet screen of the Otis app"
+                                                data-dark="assets/img/offers-pet-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Pet</b><span>1 offer</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-offers-auto" data-spy data-block
+                                    data-section="offers" data-title="Auto" data-section-title="Offers"
+                                    data-full="assets/img/offers-auto.webp"
+                                    data-full-dark="assets/img/offers-auto-dark.webp"
+                                    data-desc="2 offers. Offers module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/offers-auto.webp" width="640"
+                                                height="1746" loading="lazy" decoding="async"
+                                                alt="Auto screen of the Otis app"
+                                                data-dark="assets/img/offers-auto-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Auto</b><span>2 offers</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-offers-finance" data-spy data-block
+                                    data-section="offers" data-title="Finance" data-section-title="Offers"
+                                    data-full="assets/img/offers-finance.webp"
+                                    data-full-dark="assets/img/offers-finance-dark.webp"
+                                    data-desc="2 offers. Offers module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/offers-finance.webp" width="640"
+                                                height="1746" loading="lazy" decoding="async"
+                                                alt="Finance screen of the Otis app"
+                                                data-dark="assets/img/offers-finance-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Finance</b><span>2 offers</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-offers-shopping" data-spy data-block data-section="offers"
+                                    data-title="Shopping" data-section-title="Offers"
+                                    data-full="assets/img/offers-shopping.webp"
+                                    data-full-dark="assets/img/offers-shopping-dark.webp"
+                                    data-desc="1 offer. Offers module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/offers-shopping.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Shopping screen of the Otis app"
+                                                data-dark="assets/img/offers-shopping-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Shopping</b><span>1 offer</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-offers-purchased-empty" data-spy data-block
+                                    data-section="offers" data-title="Purchased — empty" data-section-title="Offers"
+                                    data-full="assets/img/offers-purchased-empty.webp"
+                                    data-full-dark="assets/img/offers-purchased-empty-dark.webp"
+                                    data-desc="No purchases yet. Offers module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/offers-purchased-empty.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Purchased — empty screen of the Otis app"
+                                                data-dark="assets/img/offers-purchased-empty-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Purchased — empty</b><span>No purchases yet</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-offers-handpicked-empty" data-spy data-block
+                                    data-section="offers" data-title="Handpicked — empty" data-section-title="Offers"
+                                    data-full="assets/img/offers-handpicked-empty.webp"
+                                    data-full-dark="assets/img/offers-handpicked-empty-dark.webp"
+                                    data-desc="Curating deals. Offers module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/offers-handpicked-empty.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Handpicked — empty screen of the Otis app"
+                                                data-dark="assets/img/offers-handpicked-empty-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Handpicked — empty</b><span>Curating deals</span></figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="pager"><a class="prev" href="#goals"><small>← Previous</small><b>Goals</b></a><a
+                            class="next" href="#advance"><small>Next →</small><b>Cash Advance</b></a></div>
+                </section>
+                <section class="doc-section" id="advance" data-spy data-section="advance" data-title="Cash Advance"
+                    data-section-title="Cash Advance">
+                    <header class="sec-head reveal"><span class="sec-ico"><i
+                                class="bi bi-lightning-charge-fill"></i></span>
+                        <div>
+                            <div class="sec-kicker">Module 07 · Product flow</div>
+                            <h2>Cash Advance</h2>
+                            <p>The $50 → $200 unlock ladder, funding and confirmation, active repayment and the
+                                repay-early sheet.</p>
+                            <div class="chips"><span class="chip">7 screens</span><span class="chip">Get Cash
+                                    Advance</span><span class="chip">Active Repayment</span><span class="chip">Repay
+                                    early</span></div>
+                        </div>
+                    </header>
+                    <article class="doc-block screens-block reveal in">
+                        <div class="stage">
+                            <div class="shots">
+                                <figure class="shot" id="s-advance-eligible" data-spy data-block data-section="advance"
+                                    data-title="Cash Advance card" data-section-title="Cash Advance"
+                                    data-full="assets/img/advance-eligible.webp"
+                                    data-full-dark="assets/img/advance-eligible-dark.webp"
+                                    data-desc="Eligible state with Get button. Cash Advance module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/advance-eligible.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Cash Advance card screen of the Otis app"
+                                                data-dark="assets/img/advance-eligible-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Cash Advance card</b><span>Eligible state with Get button</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-advance-get" data-spy data-block data-section="advance"
+                                    data-title="Get Cash Advance" data-section-title="Cash Advance"
+                                    data-full="assets/img/advance-get.webp"
+                                    data-full-dark="assets/img/advance-get-dark.webp"
+                                    data-desc="Limit ladder and funding method. Cash Advance module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/advance-get.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Get Cash Advance screen of the Otis app"
+                                                data-dark="assets/img/advance-get-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Get Cash Advance</b><span>Limit ladder and funding method</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-advance-confirm" data-spy data-block data-section="advance"
+                                    data-title="Confirm Your Advance" data-section-title="Cash Advance"
+                                    data-full="assets/img/advance-confirm.webp"
+                                    data-full-dark="assets/img/advance-confirm-dark.webp"
+                                    data-desc="Confirmation bottom sheet. Cash Advance module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/advance-confirm.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Confirm Your Advance screen of the Otis app"
+                                                data-dark="assets/img/advance-confirm-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Confirm Your Advance</b><span>Confirmation bottom sheet</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-advance-dashboard-card" data-spy data-block
+                                    data-section="advance" data-title="Cash Advance card — repayment"
+                                    data-section-title="Cash Advance" data-full="assets/img/advance-dashboard-card.webp"
+                                    data-full-dark="assets/img/advance-dashboard-card-dark.webp"
+                                    data-desc="Repay your current advance. Cash Advance module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/advance-dashboard-card.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Cash Advance card — repayment screen of the Otis app"
+                                                data-dark="assets/img/advance-dashboard-card-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Cash Advance card — repayment</b><span>Repay your current
+                                            advance</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-advance-active" data-spy data-block data-section="advance"
+                                    data-title="Active Repayment" data-section-title="Cash Advance"
+                                    data-full="assets/img/advance-active.webp"
+                                    data-full-dark="assets/img/advance-active-dark.webp"
+                                    data-desc="Advance sent, balance due. Cash Advance module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/advance-active.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Active Repayment screen of the Otis app"
+                                                data-dark="assets/img/advance-active-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Active Repayment</b><span>Advance sent, balance due</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-advance-repay-sheet" data-spy data-block
+                                    data-section="advance" data-title="Repay early" data-section-title="Cash Advance"
+                                    data-full="assets/img/advance-repay-sheet.webp"
+                                    data-full-dark="assets/img/advance-repay-sheet-dark.webp"
+                                    data-desc="Amount pre-filled with balance due. Cash Advance module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/advance-repay-sheet.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Repay early screen of the Otis app"
+                                                data-dark="assets/img/advance-repay-sheet-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Repay early</b><span>Amount pre-filled with balance due</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-advance-unlocked" data-spy data-block data-section="advance"
+                                    data-title="Your advance limit" data-section-title="Cash Advance"
+                                    data-full="assets/img/advance-unlocked.webp"
+                                    data-full-dark="assets/img/advance-unlocked-dark.webp"
+                                    data-desc="Repaid, highest limit unlocked. Cash Advance module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/advance-unlocked.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Your advance limit screen of the Otis app"
+                                                data-dark="assets/img/advance-unlocked-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Your advance limit</b><span>Repaid, highest limit unlocked</span>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="pager"><a class="prev" href="#offers"><small>← Previous</small><b>Offers</b></a><a
+                            class="next" href="#cart"><small>Next →</small><b>Cart &amp; Orders</b></a></div>
+                </section>
+                <section class="doc-section" id="cart" data-spy data-section="cart" data-title="Cart &amp; Orders"
+                    data-section-title="Cart &amp; Orders">
+                    <header class="sec-head reveal"><span class="sec-ico"><i class="bi bi-cart3"></i></span>
+                        <div>
+                            <div class="sec-kicker">Module 08 · Commerce</div>
+                            <h2>Cart &amp; Orders</h2>
+                            <p>Subscription cart, checkout bar and the order-confirmed receipt.</p>
+                            <div class="chips"><span class="chip">2 screens</span><span class="chip">Cart</span><span
+                                    class="chip">Order Confirmed</span></div>
+                        </div>
+                    </header>
+                    <article class="doc-block screens-block reveal in">
+                        <div class="stage">
+                            <div class="shots">
+                                <figure class="shot" id="s-cart" data-spy data-block data-section="cart"
+                                    data-title="Cart" data-section-title="Cart &amp; Orders"
+                                    data-full="assets/img/cart.webp" data-full-dark="assets/img/cart-dark.webp"
+                                    data-desc="1 product: Virtual Telehealth++. Cart &amp; Orders module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/cart.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Cart screen of the Otis app"
+                                                data-dark="assets/img/cart-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Cart</b><span>1 product: Virtual Telehealth++</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-order-confirmed" data-spy data-block
+                                    data-section="cart" data-title="Order Confirmed"
+                                    data-section-title="Cart &amp; Orders" data-full="assets/img/order-confirmed.webp"
+                                    data-full-dark="assets/img/order-confirmed-dark.webp"
+                                    data-desc="Receipt-style page. Cart &amp; Orders module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/order-confirmed.webp" width="640"
+                                                height="2242" loading="lazy" decoding="async"
+                                                alt="Order Confirmed screen of the Otis app"
+                                                data-dark="assets/img/order-confirmed-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Order Confirmed</b><span>Receipt-style page</span></figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="pager"><a class="prev" href="#advance"><small>← Previous</small><b>Cash
+                                Advance</b></a><a class="next" href="#menu"><small>Next →</small><b>Menu &amp;
+                                Profile</b></a></div>
+                </section>
+                <section class="doc-section" id="menu" data-spy data-section="menu" data-title="Menu &amp; Profile"
+                    data-section-title="Menu &amp; Profile">
+                    <header class="sec-head reveal"><span class="sec-ico"><i class="bi bi-person-circle"></i></span>
+                        <div>
+                            <div class="sec-kicker">Module 09 · Drawer</div>
+                            <h2>Menu &amp; Profile</h2>
+                            <p>Drawer, profile, banking, orders and reminders.</p>
+                            <div class="chips"><span class="chip">11 screens</span><span class="chip">Side
+                                    menu</span><span class="chip">My Profile</span><span class="chip">Bank
+                                    Accounts</span></div>
+                        </div>
+                    </header>
+                    <article class="doc-block screens-block reveal in">
+                        <div class="stage">
+                            <div class="shots">
+                                <figure class="shot is-tall" id="s-menu-drawer" data-spy data-block data-section="menu"
+                                    data-title="Side menu" data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-drawer.webp"
+                                    data-full-dark="assets/img/menu-drawer-dark.webp"
+                                    data-desc="Navigation drawer. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-drawer.webp" width="640"
+                                                height="1724" loading="lazy" decoding="async"
+                                                alt="Side menu screen of the Otis app"
+                                                data-dark="assets/img/menu-drawer-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Side menu</b><span>Navigation drawer</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-menu-profile" data-spy data-block data-section="menu"
+                                    data-title="My Profile" data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-profile.webp"
+                                    data-full-dark="assets/img/menu-profile-dark.webp"
+                                    data-desc="Profile hero and personal info. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-profile.webp" width="640"
+                                                height="1951" loading="lazy" decoding="async"
+                                                alt="My Profile screen of the Otis app"
+                                                data-dark="assets/img/menu-profile-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>My Profile</b><span>Profile hero and personal info</span>
+                                    </figcaption>
+                                </figure>
+                                <figure class="shot" id="s-menu-bank-accounts" data-spy data-block data-section="menu"
+                                    data-title="Bank Accounts" data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-bank-accounts.webp"
+                                    data-full-dark="assets/img/menu-bank-accounts-dark.webp"
+                                    data-desc="Institution group. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-bank-accounts.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Bank Accounts screen of the Otis app"
+                                                data-dark="assets/img/menu-bank-accounts-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Bank Accounts</b><span>Institution group</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-menu-connect-accounts" data-spy data-block
+                                    data-section="menu" data-title="Connect Accounts"
+                                    data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-connect-accounts.webp"
+                                    data-full-dark="assets/img/menu-connect-accounts-dark.webp"
+                                    data-desc="Link or add manually. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-connect-accounts.webp"
+                                                width="640" height="1499" loading="lazy" decoding="async"
+                                                alt="Connect Accounts screen of the Otis app"
+                                                data-dark="assets/img/menu-connect-accounts-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Connect Accounts</b><span>Link or add manually</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-menu-account-linked" data-spy data-block data-section="menu"
+                                    data-title="Linked tab" data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-account-linked.webp"
+                                    data-full-dark="assets/img/menu-account-linked-dark.webp"
+                                    data-desc="Empty state. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-account-linked.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Linked tab screen of the Otis app"
+                                                data-dark="assets/img/menu-account-linked-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Linked tab</b><span>Empty state</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-menu-account-manual" data-spy data-block data-section="menu"
+                                    data-title="Manual tab" data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-account-manual.webp"
+                                    data-full-dark="assets/img/menu-account-manual-dark.webp"
+                                    data-desc="My cash. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-account-manual.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="Manual tab screen of the Otis app"
+                                                data-dark="assets/img/menu-account-manual-dark.webp"><span
+                                                class="expand" aria-hidden="true"><i
+                                                    class="bi bi-arrows-angle-expand"></i></span></div>
+                                    </div>
+                                    <figcaption><b>Manual tab</b><span>My cash</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-menu-statement" data-spy data-block data-section="menu"
+                                    data-title="Account Statement" data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-statement.webp"
+                                    data-full-dark="assets/img/menu-statement-dark.webp"
+                                    data-desc="Balance and history. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-statement.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Account Statement screen of the Otis app"
+                                                data-dark="assets/img/menu-statement-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Account Statement</b><span>Balance and history</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-menu-add-funds" data-spy data-block data-section="menu"
+                                    data-title="Add funds" data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-add-funds.webp"
+                                    data-full-dark="assets/img/menu-add-funds-dark.webp"
+                                    data-desc="Bottom sheet. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-add-funds.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Add funds screen of the Otis app"
+                                                data-dark="assets/img/menu-add-funds-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Add funds</b><span>Bottom sheet</span></figcaption>
+                                </figure>
+                                <figure class="shot is-tall" id="s-menu-orders" data-spy data-block data-section="menu"
+                                    data-title="My Orders" data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-orders.webp"
+                                    data-full-dark="assets/img/menu-orders-dark.webp"
+                                    data-desc="4 active orders. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-orders.webp" width="640"
+                                                height="1914" loading="lazy" decoding="async"
+                                                alt="My Orders screen of the Otis app"
+                                                data-dark="assets/img/menu-orders-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>My Orders</b><span>4 active orders</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-menu-reminders" data-spy data-block data-section="menu"
+                                    data-title="Reminders" data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-reminders.webp"
+                                    data-full-dark="assets/img/menu-reminders-dark.webp"
+                                    data-desc="List with filters. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-reminders.webp" width="640"
+                                                height="1349" loading="lazy" decoding="async"
+                                                alt="Reminders screen of the Otis app"
+                                                data-dark="assets/img/menu-reminders-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>Reminders</b><span>List with filters</span></figcaption>
+                                </figure>
+                                <figure class="shot" id="s-menu-reminder-view" data-spy data-block data-section="menu"
+                                    data-title="View Reminder" data-section-title="Menu &amp; Profile"
+                                    data-full="assets/img/menu-reminder-view.webp"
+                                    data-full-dark="assets/img/menu-reminder-view-dark.webp"
+                                    data-desc="Detail and actions. Menu &amp; Profile module.">
+                                    <div class="phone">
+                                        <div class="phone-screen"><img src="assets/img/menu-reminder-view.webp"
+                                                width="640" height="1349" loading="lazy" decoding="async"
+                                                alt="View Reminder screen of the Otis app"
+                                                data-dark="assets/img/menu-reminder-view-dark.webp"><span class="expand"
+                                                aria-hidden="true"><i class="bi bi-arrows-angle-expand"></i></span>
+                                        </div>
+                                    </div>
+                                    <figcaption><b>View Reminder</b><span>Detail and actions</span></figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="pager"><a class="prev" href="#cart"><small>← Previous</small><b>Cart &amp;
+                                Orders</b></a><span></span></div>
+                </section>
+                <footer class="doc-footer"><img src="assets/img/logo-white.png" alt="Otis" class="ft-logo"><span>Otis
+                        App Documentation · built from 60 app screens · December 2026</span></footer>
+            </main>
+        </div>
+        <div class="modal fade lb" id="lightbox" tabindex="-1" aria-labelledby="lbTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <div>
+                            <h5 class="modal-title" id="lbTitle"></h5>
+                            <div class="modal-sub" id="lbSection"></div>
+                        </div><button type="button" class="btn-close" data-bs-dismiss="modal"
+                            aria-label="Close"></button>
+                    </div>
+                    <div class="lb-body">
+                        <div class="lb-phone" id="lbPhone"><img id="lbImg" src="" alt=""></div>
+                        <div class="lb-side">
+                            <div class="count" id="lbCount"></div>
+                            <p id="lbDesc"></p>
+                            <div class="lb-nav"><button type="button" id="lbPrev" aria-label="Previous screen"><i
+                                        class="bi bi-arrow-left"></i></button><button type="button" id="lbNext"
+                                    aria-label="Next screen"><i class="bi bi-arrow-right"></i></button></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="fab-top" id="fabTop" type="button" aria-label="Back to top"><i
+                class="bi bi-arrow-up"></i></button>
+    </div>
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="js/docs.js"></script>
+</body>
+
+</html>
